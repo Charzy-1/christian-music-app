@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #1B1F4B;
+  --color-gold: #E8B04B;
+  --color-cream: #FBF8F1;
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}

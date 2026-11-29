@@ -1,0 +1,25 @@
+{
+  "name": "christian-music-app",
+  "version": "1.0.0",
+  "description": "It is a christian music app that will let people can learn about it, download it, and find the artist's music and socials in partial fulfilment of Sihkerh internship .",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Charzy-1/christian-music-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Charzy-1/christian-music-app/issues"
+  },
+  "homepage": "https://github.com/Charzy-1/christian-music-app#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
