@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="dist/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-cream font-sans text-slate-700 antialiased">
+
+<header class="sticky top-0 z-40 bg-navy text-white">
+  <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
+    <a href="index.html" class="font-display text-2xl font-bold">Selah<span class="text-gold">.</span></a>
+    <button id="menuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu" class="p-2 text-2xl md:hidden">☰</button>
+    <nav id="menu" class="absolute left-0 top-full hidden w-full bg-navy px-5 pb-5 md:static md:block md:w-auto md:p-0">
+      <ul class="flex flex-col gap-4 text-sm font-medium md:flex-row md:gap-8 [&_a:hover]:text-gold">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="bg-navy text-white">
+    <div class="mx-auto max-w-6xl px-5 py-14">
+      <h1 class="font-display text-4xl font-bold md:text-5xl">About</h1>
+    </div>
+  </section>
+
+  <!-- Artist bio -->
+  <section class="mx-auto grid max-w-6xl items-center gap-10 px-5 py-16 md:grid-cols-[1fr_2fr]">
+    <div class="grid aspect-square place-items-center rounded-3xl bg-linear-to-br from-navy to-indigo-700 text-8xl text-gold" role="img" aria-label="Artist photo placeholder">♪</div>
+    <div>
+      <h2 class="font-display text-3xl font-bold text-navy">Ada Grace</h2>
+      <p class="mt-4">Ada is a worship leader and songwriter whose songs grew out of Sunday mornings, late-night prayer and a simple belief: worship belongs in every part of life.</p>
+      <p class="mt-4">After years of leading worship in her local church, she began recording songs to share with a wider family of believers. Her music blends gospel, acoustic and contemporary sounds with honest, scripture-rooted lyrics.</p>
+    </div>
+  </section>
+
+  <!-- Mission -->
+  <section class="bg-white">
+    <div class="mx-auto max-w-6xl px-5 py-16">
+      <h2 class="font-display text-3xl font-bold text-navy">Our mission</h2>
+      <p class="mt-4 max-w-2xl text-lg">Selah exists to help people pause, worship and meet with God through music, anywhere and at any time.</p>
+      <div class="mt-8 grid gap-6 md:grid-cols-3">
+        <div class="rounded-2xl bg-cream p-6"><h3 class="font-semibold text-navy">Worship first</h3><p class="mt-2 text-sm">Every song points to Jesus, not to the stage.</p></div>
+        <div class="rounded-2xl bg-cream p-6"><h3 class="font-semibold text-navy">Rooted in Scripture</h3><p class="mt-2 text-sm">Lyrics and daily verses anchored in the Word.</p></div>
+        <div class="rounded-2xl bg-cream p-6"><h3 class="font-semibold text-navy">Open to everyone</h3><p class="mt-2 text-sm">Free to download and easy to use on any phone.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-3xl px-5 py-16 text-center">
+    <blockquote class="font-display text-2xl text-navy">“Let every thing that hath breath praise the LORD.”</blockquote>
+    <p class="mt-2 text-sm text-slate-500">Psalm 150:6</p>
+  </section>
+</main>
+
+<footer class="bg-navy text-indigo-200">
+  <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-5 py-8 text-sm sm:flex-row">
+    <p>© <span id="year"></span> Selah. All rights reserved.</p>
+    <p class="space-x-4"><a class="hover:text-gold" href="music.html">Music</a><a class="hover:text-gold" href="contact.html">Contact</a><a class="hover:text-gold" href="privacy.html">Privacy Policy</a></p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
