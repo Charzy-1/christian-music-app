@@ -73,5 +73,6 @@ if (form) {
     const d = new FormData(form);
     const body = `${d.get("message")}\n\n— ${d.get("name")} (${d.get("email")})`;
     location.href = `mailto:hello@selahmusic.app?subject=${encodeURIComponent("Message from " + d.get("name"))}&body=${encodeURIComponent(body)}`;
+    form.reset();
   });
 }
